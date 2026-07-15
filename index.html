@@ -1,13 +1,52 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>clima</title>
+    <title>Clima</title>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <div class="search">
+        <input
+          id="city-input"
+          class="search-input"
+          type="text"
+          placeholder="Digite o nome da cidade"
+        />
+        <button id="search-button" class="search-button">Buscar</button>
+      </div>
+
+      <main class="card">
+        <aside class="sidebar">
+          <div id="temperature" class="temperature"></div>
+          <div id="location" class="location"></div>
+          <div id="current-day" class="current-day"></div>
+          <div id="day-night" class="day-night"></div>
+          <div id="condition" class="condition"></div>
+        </aside>
+
+        <section class="main-area">
+          <div class="metric">
+            <span class="metric-label">Umidade</span>
+            <span id="humidity" class="metric-value"></span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Sensação térmica</span>
+            <span id="apparent-temperature" class="metric-value"></span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Precipitação</span>
+            <span id="precipitation" class="metric-value"></span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Vento</span>
+            <span id="wind" class="metric-value"></span>
+          </div>
+        </section>
+      </main>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

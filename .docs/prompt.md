@@ -1,4 +1,4 @@
-Como base no arquivo @.docs\tasks.md faça a implementação da fase 2 do projeto.
+Como base no arquivo @.docs\tasks.md faça a implementação da fase 3 do projeto.
 Para cada task, verifique os critérios de aprovação antes de ir para a próxima task.
 Ao terminar e aprovar uma task, marque os otens feitos com [x].
 Utilize código simples e de fácil manutenção.
