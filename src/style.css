@@ -1,12 +1,13 @@
 :root {
   --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --page-bg: #f2f2f2;
+  --page-bg: #374950;
   --card-bg: #ffffff;
   --accent: #0076cd;
   --text: #21262d;
 
   --card-text: var(--text);
   --card-muted: #57606a;
+  --metric-bg: #e5eff5;
   --search-text: var(--text);
   --border: #d0d7de;
 
@@ -119,9 +120,42 @@ body {
   flex: 0 0 240px;
 }
 
-.main-area {
+.temperature {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.location {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.current-day {
+  font-size: 14px;
+  color: var(--card-muted);
+}
+
+.day-night {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.day-night-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.condition {
+  font-size: 16px;
+  color: var(--card-muted);
+}
+
+.main-area {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 16px;
   flex: 1;
 }
@@ -130,6 +164,9 @@ body {
   display: flex;
   flex-direction: column;
   gap: 4px;
+  padding: 16px;
+  background: var(--metric-bg);
+  border-radius: 12px;
 }
 
 .metric-label {
@@ -140,4 +177,19 @@ body {
 .metric-value {
   font-size: 18px;
   font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 24px;
+  }
+
+  .result {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .sidebar {
+    flex-basis: auto;
+  }
 }
