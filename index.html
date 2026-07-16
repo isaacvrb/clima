@@ -19,32 +19,42 @@
       </div>
 
       <main class="card">
-        <aside class="sidebar">
-          <div id="temperature" class="temperature"></div>
-          <div id="location" class="location"></div>
-          <div id="current-day" class="current-day"></div>
-          <div id="day-night" class="day-night"></div>
-          <div id="condition" class="condition"></div>
-        </aside>
+        <div id="empty-state" class="empty-state">
+          <p class="empty-message">Pesquise uma cidade para ver o clima</p>
+        </div>
 
-        <section class="main-area">
-          <div class="metric">
-            <span class="metric-label">Umidade</span>
-            <span id="humidity" class="metric-value"></span>
-          </div>
-          <div class="metric">
-            <span class="metric-label">Sensação térmica</span>
-            <span id="apparent-temperature" class="metric-value"></span>
-          </div>
-          <div class="metric">
-            <span class="metric-label">Precipitação</span>
-            <span id="precipitation" class="metric-value"></span>
-          </div>
-          <div class="metric">
-            <span class="metric-label">Vento</span>
-            <span id="wind" class="metric-value"></span>
-          </div>
-        </section>
+        <div id="loading-state" class="loading-state" hidden>
+          <div class="spinner"></div>
+        </div>
+
+        <div id="result" class="result" hidden>
+          <aside class="sidebar">
+            <div id="temperature" class="temperature"></div>
+            <div id="location" class="location"></div>
+            <div id="current-day" class="current-day"></div>
+            <div id="day-night" class="day-night"></div>
+            <div id="condition" class="condition"></div>
+          </aside>
+
+          <section class="main-area">
+            <div class="metric">
+              <span class="metric-label">Umidade</span>
+              <span id="humidity" class="metric-value"></span>
+            </div>
+            <div class="metric">
+              <span class="metric-label">Sensação térmica</span>
+              <span id="apparent-temperature" class="metric-value"></span>
+            </div>
+            <div class="metric">
+              <span class="metric-label">Precipitação</span>
+              <span id="precipitation" class="metric-value"></span>
+            </div>
+            <div class="metric">
+              <span class="metric-label">Vento</span>
+              <span id="wind" class="metric-value"></span>
+            </div>
+          </section>
+        </div>
       </main>
     </div>
     <script type="module" src="/src/main.ts"></script>
