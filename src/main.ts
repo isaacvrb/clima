@@ -19,6 +19,7 @@ const location = document.querySelector<HTMLElement>('#location')!
 const currentDay = document.querySelector<HTMLElement>('#current-day')!
 const dayNightIcon = document.querySelector<HTMLImageElement>('#day-night-icon')!
 const dayNightText = document.querySelector<HTMLElement>('#day-night-text')!
+const dayNightTime = document.querySelector<HTMLElement>('#day-night-time')!
 const condition = document.querySelector<HTMLElement>('#condition')!
 
 const humidity = document.querySelector<HTMLElement>('#humidity')!
@@ -46,6 +47,7 @@ function renderSidebar(data: CombinedWeatherData) {
   const isDay = current.is_day === 1
   dayNightIcon.src = isDay ? sunIcon : moonIcon
   dayNightText.textContent = isDay ? 'Dia' : 'Noite'
+  dayNightTime.textContent = current.time.split('T')[1]
 
   condition.textContent = weatherCodeToDescription(current.weather_code)
 }

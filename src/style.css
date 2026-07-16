@@ -121,13 +121,13 @@ body {
 }
 
 .temperature {
-  font-size: 56px;
+  font-size: 42px;
   font-weight: 700;
   line-height: 1;
 }
 
 .location {
-  font-size: 20px;
+  font-size: 17px;
   font-weight: 600;
 }
 
@@ -137,6 +137,7 @@ body {
 }
 
 .day-night {
+  font-size: 15px;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -146,6 +147,10 @@ body {
 .day-night-icon {
   width: 24px;
   height: 24px;
+}
+
+.day-night-time {
+  color: var(--card-muted);
 }
 
 .condition {
